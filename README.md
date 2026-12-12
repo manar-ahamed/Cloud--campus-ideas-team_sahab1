@@ -4,7 +4,7 @@ Our mini project idea for Advanced Information Systems.
 
 ## Team:
 - Manar Ahmed, GitHub: @manar-ahamed
-- Shosho, GitHub: @shroukkhiled294
+- Shosho, GitHub: @shroukkhiled294-wq
 
 ## Problem:
 In the exam weeks the labs and the study rooms in our faculty are full all the time, and there is no easy way to know what is free. A student walks from one lab to another looking for an empty bench or a free microscope, and sometimes two groups write their names on the same paper sheet on the door. We wanted a simple way to see the free hours before leaving the class.
