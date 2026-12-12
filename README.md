@@ -26,3 +26,4 @@ A small web page on a cloud service, where a student can see the free hours of a
 2. Fewer double bookings, because there is one schedule instead of a paper sheet.
 3. The equipment is used better, because empty labs can be seen and used.
 
+Notes: This repository is for a GitHub practice project. We are not building the application. We are writing the idea and practising Issues, branches and Pull Requests.
