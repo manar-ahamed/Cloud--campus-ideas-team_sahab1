@@ -1,1 +1,1 @@
-# Team contributionsWe worked on this project together. This table shows who did what.| Name | GitHub username | What each of us did || --- | --- | --- || Manar Ahmed | @manar-ahamed | Repo setup, problem section, team names, review || Shosho | @shroukkhiled294 | Idea and benefits, reflection.md, table, review |
+Team contributions: We worked on this project together. Manar Ahmed (@manar-ahamed) did the repo setup, the problem section, the team names and the review. Shosho (@shroukkhiled294) did the idea and the benefits, the reflection file, the table and the review.
